@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "foxy-fabrics",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "binding": "ASSETS", "directory": ".open-next/assets" },
+  "observability": { "enabled": true },
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://your-domain.com"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "foxy-fabrics-db",
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    { "binding": "MEDIA", "bucket_name": "foxy-fabrics-media" }
+  ],
+  "services": [
+    { "binding": "WORKER_SELF_REFERENCE", "service": "foxy-fabrics" }
+  ]
+}
