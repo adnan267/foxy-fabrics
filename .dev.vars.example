@@ -1,0 +1,3 @@
+# Local development secrets for `npm run preview` (copy to .dev.vars)
+AUTH_SECRET=change-me-to-a-random-string-of-32-plus-characters
+NEXT_PUBLIC_SITE_URL=http://localhost:8787

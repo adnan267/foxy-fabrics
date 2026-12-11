@@ -1,0 +1,13 @@
+node_modules
+.next
+.open-next
+.wrangler
+.local
+.env
+.env.*
+.dev.vars
+src/generated
+prisma/generated-node
+*.tsbuildinfo
+next-env.d.ts
+brand-assets
