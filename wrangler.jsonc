@@ -7,13 +7,13 @@
   "assets": { "binding": "ASSETS", "directory": ".open-next/assets" },
   "observability": { "enabled": true },
   "vars": {
-    "NEXT_PUBLIC_SITE_URL": "https://your-domain.com"
+    "NEXT_PUBLIC_SITE_URL": "https://foxyfabrics.store"
   },
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "foxy-fabrics-db",
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "database_id": "0d8adbae-fcc2-4d9d-b1b3-9320721e3982",
       "migrations_dir": "migrations"
     }
   ],
